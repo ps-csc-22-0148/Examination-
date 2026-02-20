@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New VR Scene</title>
+
+  <!-- A-Frame -->
+  <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
+</head>
+
+<body>
+  <a-scene>
+
+    <!-- ===== Assets ===== -->
+    <a-assets>
+      <!-- Textures -->
+      <img id="sky" src="texture/sky.jpg">
+      <img id="grass" src="texture/grass.jpg">
+
+      <!-- House model -->
+      <a-asset-item id="house" src="model/modern_luxury_villa_house_building_with_pool.glb"></a-asset-item>
+    </a-assets>
+
+    <!-- ===== Sky Background ===== -->
+    <a-sky src="#sky"></a-sky>
+
+    <!-- ===== Grass Ground ===== -->
+    <a-plane
+      rotation="-90 0 0"
+      width="500"
+      height="500"
+      material="src:#grass; repeat:50 50; roughness:1">
+    </a-plane>
+
+    <!-- ===== Lighting ===== -->
+    <a-entity light="type:ambient; intensity:1"></a-entity>
+    <a-entity light="type:directional; intensity:1" position="5 10 7"></a-entity>
+
+    <!-- ===== Camera ===== -->
+    <a-entity camera position="0 5 0" look-controls wasd-controls></a-entity>
+
+    <!-- ===== House (centered) ===== -->
+    <a-entity
+      gltf-model="#house"
+      position="500 1 -80"
+      rotation="0 360 0"
+      scale="3 3.5 3.5">
+    </a-entity>
+
+    <a-asset-item id="bed" src="model/bed.glb"></a-asset-item>
+    <a-entity
+     gltf-model="#bed"
+     position="3 12 -93"
+     rotation="0 180 0"
+     scale="5 5 5">
+    </a-entity>
+
+    <a-asset-item id="wardrobe" src="model/wardrobe.glb"></a-asset-item>
+    <a-entity
+     gltf-model="#wardrobe"
+     position="2 12 -100"
+     rotation="0 90 0"
+     scale="0.03 0.03 0.03">
+    </a-entity>
+
+    <a-asset-item id="sofa" src="model/sofa_grey_fabric.glb"></a-asset-item>
+    <a-entity
+     gltf-model="#sofa"
+     position="15 1 -92"
+     rotation="0 360 0"
+     scale="0.03 0.03 0.03">
+    </a-entity>
+
+    <a-asset-item id="lamp" src="model/lamp.glb"></a-asset-item>
+    <a-entity
+     gltf-model="#lamp"
+     position="5 6.4 -92"
+     rotation="0 360 0"
+     scale="0.5 0.5 0.5">
+    </a-entity>
+
+    <a-asset-item id="stand" src="model/small_tv_stand.glb"></a-asset-item>
+    <a-entity
+     gltf-model="#stand"
+     position="-3.5 1 -92"
+     rotation="0 270 0"
+     scale="3 3 3">
+    </a-entity>
+
+    
+    <a-asset-item id="flat_screen" src="model/flat_screen_television.glb"></a-asset-item>
+    <a-entity
+     gltf-model="#flat_screen"
+     position="-3.5 3 -92"
+     rotation="0 360 0"
+     scale="5 3 5">
+    </a-entity>
+
+    <a-asset-item id="dinningkitchen" src="model/dinningkitchen_room.glb"></a-asset-item>
+    <a-entity
+     gltf-model="#dinningkitchen"
+     position="10 1 -120"
+     rotation="0 360 0"
+     scale="0.05 0.1 0.05">
+    </a-entity>
+
+    <a-asset-item id="basket_ball" src="model/basket_ball_court.glb"></a-asset-item>
+    <a-entity
+     gltf-model="#basket_ball"
+     position="-19 -4.5 -92"
+     rotation="0 360 0"
+     scale="0.5 1 0.5.0">
+    </a-entity>
+
+    <a-asset-item id="2019_audi_r8" src="model/2019_audi_r8_v10_performance_quattro.glb"></a-asset-item>
+    <a-entity
+     gltf-model="#2019_audi_r8"
+     position="-19 0 -72"
+     rotation="0 360 0"
+     scale="500 500 500">
+    </a-entity>
+
+
+    
+
+    
+
+
+
+
+
+
+
+
+  </a-scene>
+</body>
+</html
